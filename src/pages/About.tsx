@@ -6,6 +6,7 @@ import farmPhoto from "@/assets/hero-poultry-farm.jpg";
 import peterPhoto from "@/assets/peter-krahenbuhl.jpg";
 import abisaiPhoto from "@/assets/abisai-nandi.jpg";
 import jamesPhoto from "@/assets/james-obimbo.png";
+import sheenaPhoto from "@/assets/sheena-prasad.png";
 import mititiPhoto from "@/assets/mititi-isaac.jpg";
 import mumbuaPhoto from "@/assets/mumbua-mutuku.jpeg";
 import dicksonPhoto from "@/assets/dickson-mumo.jpeg";
@@ -37,10 +38,17 @@ const team = [
   // },
   {
     name: "Jacqueline Maganga",
-    position: "Marketing Director",
+    position: "Sales & Marketing Director",
     image: "/Jacqueline Maganga - AgriFlock 360.png",
     linkedin: "https://www.linkedin.com/in/jacqueline-maganga-05a04391/",
     bio: "With over a decade driving customer acquisition across fintech, FMCG, and digital strategy, including growth roles at Numida (YC W22) and high-profile campaigns for KFC, NCBA Bank, Uber Eats, and Nivea East Africa, Jacqueline brings the CAC management discipline and channel expertise that AgriFlock 360 needs to scale farmer onboarding and activate its buyer network. She is the bridge between AgriFlock 360’s technology and the smallholder farmers, agrovets, and offtakers it exists to serve.",
+  },
+  {
+    name: "Sheena Prasad",
+    position: "Partner & Director, Branding & Marketing",
+    image: sheenaPhoto,
+    linkedin: "https://www.linkedin.com/in/sheenaprasad/",
+    bio: "Sheena has shaped the AgriFlock 360 brand from day one and leads how the company reaches farmers, partners and investors. She brings over a decade of brand and marketing leadership, including 8+ years at E. & J. Gallo Winery taking brand ideas to market-ready packaging. She led communications for SF Climate Week 2024 and is a Climatebase Fellow in climate, food and agriculture.",
   },
   {
     name: "James Obimbo",
