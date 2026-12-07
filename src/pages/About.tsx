@@ -47,7 +47,7 @@ const team = [
     name: "Sheena Prasad",
     position: "Partner & Director, Branding & Marketing",
     image: sheenaPhoto,
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/sheenaprasad/",
     bio: "Sheena has shaped the AgriFlock 360 brand from day one and leads how the company reaches farmers, partners and investors. She brings over a decade of brand and marketing leadership, including 8+ years at E. & J. Gallo Winery taking brand ideas to market-ready packaging. She led communications for SF Climate Week 2024 and is a Climatebase Fellow in climate, food and agriculture.",
   },
   {
